@@ -1,0 +1,21 @@
+# DigitalOcean App Platform specification for VoltKit.
+# You can either import this file in the App Platform UI, or just connect the
+# GitHub repo and App Platform will detect the Node.js app automatically.
+name: voltkit-store
+region: fra
+services:
+  - name: web
+    environment_slug: node-js
+    github:
+      repo: sarkorbekone/electronics_co
+      branch: main
+      deploy_on_push: true        # <-- this is the CI/CD: every push auto-deploys
+    build_command: npm install
+    run_command: npm start
+    http_port: 8080
+    instance_count: 1
+    instance_size_slug: basic-xxs
+    health_check:
+      http_path: /health
+    routes:
+      - path: /

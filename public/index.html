@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltKit — Electronics Accessories</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/">
+        <img src="/images/logo.svg" alt="VoltKit logo" class="brand-logo" />
+        <span>VoltKit</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/products">Products</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Quality electronics accessories, delivered fast.</h1>
+          <p>Cables, power banks, chargers and audio gear for your everyday devices — now available online from your local VoltKit store.</p>
+          <a class="btn" href="/products">Browse Products</a>
+        </div>
+        <div class="hero-art">
+          <img src="/images/powerbank.svg" alt="Featured power bank" />
+        </div>
+      </div>
+    </section>
+
+    <section class="container features">
+      <div class="feature-card">
+        <h3>Genuine products</h3>
+        <p>Every accessory is tested and backed by a local warranty.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Fast delivery</h3>
+        <p>Same-day dispatch from our store across the city.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Fair prices</h3>
+        <p>Honest pricing on the accessories you use every day.</p>
+      </div>
+    </section>
+
+    <section class="container featured">
+      <h2>Popular right now</h2>
+      <div id="featured-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 VoltKit. Electronics accessories store.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>renderFeatured();</script>
+</body>
+</html>

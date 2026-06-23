@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "USB-C Fast Charging Cable (1.5m)",
+    "category": "Cables",
+    "price": 7.99,
+    "image": "/images/usb-c-cable.svg",
+    "description": "Durable braided USB-C to USB-C cable with 60W fast charging and data sync."
+  },
+  {
+    "id": 2,
+    "name": "PowerBank 10000mAh",
+    "category": "Power",
+    "price": 24.99,
+    "image": "/images/powerbank.svg",
+    "description": "Compact 10000mAh portable battery with dual USB output and USB-C input."
+  },
+  {
+    "id": 3,
+    "name": "Wireless Earphones",
+    "category": "Audio",
+    "price": 32.5,
+    "image": "/images/earphones.svg",
+    "description": "Bluetooth 5.3 in-ear earphones with charging case and 24h total playtime."
+  },
+  {
+    "id": 4,
+    "name": "20W USB-C Wall Charger",
+    "category": "Power",
+    "price": 12.0,
+    "image": "/images/wall-charger.svg",
+    "description": "Compact 20W USB-C power adapter with fast-charge support for phones and tablets."
+  },
+  {
+    "id": 5,
+    "name": "Protective Phone Case",
+    "category": "Accessories",
+    "price": 9.5,
+    "image": "/images/phone-case.svg",
+    "description": "Shockproof silicone phone case with raised edges and precise cut-outs."
+  },
+  {
+    "id": 6,
+    "name": "Dual-Port Car Charger",
+    "category": "Power",
+    "price": 11.25,
+    "image": "/images/car-charger.svg",
+    "description": "Dual-port car charger (USB-A + USB-C) with fast charging for two devices at once."
+  }
+]

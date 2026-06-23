@@ -1,0 +1,22 @@
+{
+  "name": "voltkit-store",
+  "version": "1.0.0",
+  "description": "VoltKit - simple e-commerce store for electronics accessories, deployed on DigitalOcean App Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --runInBand"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "author": "Sarkorbek Abduvohidov (240469)",
+  "license": "MIT"
+}

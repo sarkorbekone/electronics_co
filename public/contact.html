@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — VoltKit</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/">
+        <img src="/images/logo.svg" alt="VoltKit logo" class="brand-logo" />
+        <span>VoltKit</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products">Products</a></li>
+        <li><a href="/contact" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container page-head">
+      <h1>Contact Us</h1>
+      <p>Questions about an order or a product? Send us a message.</p>
+    </section>
+
+    <section class="container contact-layout">
+      <form class="contact-form" onsubmit="handleContact(event)">
+        <label>Name
+          <input type="text" name="name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="contact-status" class="contact-status"></p>
+      </form>
+
+      <div class="contact-info">
+        <h3>VoltKit Store</h3>
+        <p>123 Amir Temur Avenue<br />Tashkent, Uzbekistan</p>
+        <p>Phone: +998 90 000 00 00</p>
+        <p>Email: hello@voltkit.example</p>
+        <p>Open: Mon–Sat, 09:00 – 19:00</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 VoltKit. Electronics accessories store.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
